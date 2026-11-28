@@ -56,6 +56,10 @@ body {
   background: transparent;
 }
 
+.dc-sidebar [data-slot="sidebar-container"] {
+  padding: 0;
+}
+
 .dc-sidebar [data-slot="sidebar-inner"] {
   border-right: 1px solid var(--dc-edge);
   background:
