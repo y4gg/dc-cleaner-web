@@ -12,6 +12,7 @@ import {
 import {
   ArchiveX,
   BellOff,
+  ChevronRight,
   MessageSquareX,
   UserRoundMinus,
   VolumeX,
@@ -37,6 +38,7 @@ export function AppNav() {
               <Link href="/servers">
                 <ArchiveX aria-hidden="true" />
                 <span>Leave</span>
+                <ChevronRight aria-hidden="true" className="dc-nav-chevron" />
               </Link>
             </SidebarMenuButton>
           </SidebarMenuItem>
@@ -45,6 +47,7 @@ export function AppNav() {
               <Link href="/mutes">
                 <VolumeX aria-hidden="true" />
                 <span>Mute</span>
+                <ChevronRight aria-hidden="true" className="dc-nav-chevron" />
               </Link>
             </SidebarMenuButton>
           </SidebarMenuItem>
@@ -62,6 +65,7 @@ export function AppNav() {
               <Link href="/friends">
                 <UserRoundMinus aria-hidden="true" />
                 <span>Remove</span>
+                <ChevronRight aria-hidden="true" className="dc-nav-chevron" />
               </Link>
             </SidebarMenuButton>
           </SidebarMenuItem>
@@ -79,6 +83,7 @@ export function AppNav() {
               <Link href="/dms">
                 <MessageSquareX aria-hidden="true" />
                 <span>Close</span>
+                <ChevronRight aria-hidden="true" className="dc-nav-chevron" />
               </Link>
             </SidebarMenuButton>
           </SidebarMenuItem>
@@ -87,6 +92,7 @@ export function AppNav() {
               <Link href="/dm-mutes">
                 <BellOff aria-hidden="true" />
                 <span>Mute</span>
+                <ChevronRight aria-hidden="true" className="dc-nav-chevron" />
               </Link>
             </SidebarMenuButton>
           </SidebarMenuItem>
