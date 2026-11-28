@@ -56,7 +56,7 @@ body {
   background: transparent;
 }
 
-.dc-sidebar [data-slot="sidebar-container"] {
+.dc-sidebar[data-slot="sidebar-container"] {
   padding: 0;
 }
 
